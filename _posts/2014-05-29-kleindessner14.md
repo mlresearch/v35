@@ -7,6 +7,7 @@ abstract: "Ordinal embedding refers to the following problem: all we know about 
   conjectured since the 1960ies that upon knowledge of all ordinal constraints a large
   but finite set of points can be approximately reconstructed up to a similarity transformation.
   The main result of our paper is a formal proof of this conjecture."
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: kleindessner14

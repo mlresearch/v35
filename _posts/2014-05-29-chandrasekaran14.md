@@ -12,6 +12,7 @@ abstract: We study the problem of learning a most biased coin among a set of coi
   given starting history of outcomes. To our knowledge, this is the first algorithm
   that employs an optimal adaptive strategy under a Bayesian setting for this problem.
   Our proof of optimality employs mathematical tools from the area of Markov games.
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: chandrasekaran14
