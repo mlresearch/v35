@@ -25,6 +25,7 @@ lastpage: 1279
 page: 1276-1279
 order: 1276
 cycles: false
+bibtex_author: Gomez-Rodriguez, Manuel and Song, Le and Schoelkopf, Bernhard
 author:
 - given: Manuel
   family: Gomez-Rodriguez

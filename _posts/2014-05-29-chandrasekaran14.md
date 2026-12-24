@@ -23,6 +23,7 @@ lastpage: 407
 page: 394-407
 order: 394
 cycles: false
+bibtex_author: Chandrasekaran, Karthekeyan and Karp, Richard
 author:
 - given: Karthekeyan
   family: Chandrasekaran

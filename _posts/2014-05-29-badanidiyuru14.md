@@ -18,6 +18,7 @@ lastpage: 1134
 page: 1109-1134
 order: 1109
 cycles: false
+bibtex_author: Badanidiyuru, Ashwinkumar and Langford, John and Slivkins, Aleksandrs
 author:
 - given: Ashwinkumar
   family: Badanidiyuru

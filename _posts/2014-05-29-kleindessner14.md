@@ -18,6 +18,7 @@ lastpage: 67
 page: 40-67
 order: 40
 cycles: false
+bibtex_author: Kleindessner, Matth{\"{a}}us and Luxburg, Ulrike
 author:
 - given: Matthäus
   family: Kleindessner
